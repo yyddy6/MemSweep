@@ -14,6 +14,10 @@
 - **透明**：代码不多，每一步做了什么都写在下面的[原理](#原理)里
 - **命令行版**：可以单独执行某个步骤，并查看每一步的结果
 
+## 下载
+
+到 [Releases](https://github.com/yyddy6/MemSweep/releases/latest) 下载 `MemSweep.exe`，双击即可运行。需要命令行版的话，再下载 `memsweep-cli.exe`。
+
 ## 系统要求
 
 - 64 位 Windows 10（1703 及以上）或 Windows 11

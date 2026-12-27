@@ -16,6 +16,10 @@ A lightweight memory cleaner for Windows. Open it, click one button, done. There
 - **Transparent**: a small codebase, with every step documented in [How it works](#how-it-works)
 - **Command-line version**: run individual steps and see the result of each one
 
+## Download
+
+Get `MemSweep.exe` from the [latest release](https://github.com/yyddy6/MemSweep/releases/latest) and run it. The command-line version, `memsweep-cli.exe`, is available there too.
+
 ## Requirements
 
 - 64-bit Windows 10 (version 1703 or later) or Windows 11
